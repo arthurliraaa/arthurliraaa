@@ -66,7 +66,7 @@ Na **Pacto Mais**, desenvolvo automações com **n8n** e **Power Automate** e co
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
       <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css3&logoColor=white">
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"><br><br>
-      🔗 <a href="https://github.com/arthurliraaa/portfolio"><b>Ver repositório</b></a>
+      🔗 <a href="https://arthur-lira.vercel.app/"><b>Ver ao vivo</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>🥟 <a href="https://github.com/arthurliraaa/baozi-store">Baozi Store</a></h3>
