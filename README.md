@@ -49,6 +49,26 @@ Na **Pacto Mais**, desenvolvo automações com **n8n** e **Power Automate** e co
       🔗 <a href="https://grana-leve.vercel.app"><b>Ver ao vivo</b></a>
     </td>
     <td width="50%" valign="top">
+      <h3>🛒 <a href="https://github.com/arthurliraaa/listai">Listaí</a></h3>
+      App instalável (PWA) para cuidar da despensa e das compras da casa. Lê código de barras, pega o preço por foto da etiqueta, guarda o histórico de gastos e permite dividir a casa com outras pessoas.<br><br>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
+      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white">
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"><br><br>
+      🔗 <a href="https://listai-pi.vercel.app"><b>Ver ao vivo</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💬 <a href="https://github.com/arthurliraaa/portfolio">Portfólio</a></h3>
+      Site em que uma única mensagem ("gastei 30 no mercado") atravessa a página e vira atendimento, gasto, pedido e contato. Tem tema escuro, currículo na mesma tela e versão para celular, sem bibliotecas.<br><br>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+      <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css3&logoColor=white">
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"><br><br>
+      🔗 <a href="https://github.com/arthurliraaa/portfolio"><b>Ver repositório</b></a>
+    </td>
+    <td width="50%" valign="top">
       <h3>🥟 <a href="https://github.com/arthurliraaa/baozi-store">Baozi Store</a></h3>
       API REST de uma loja com CRUD de clientes, produtos e pedidos, em camadas (entidade, repositório e controller). Inclui coleção do Postman e diagrama de casos de uso.<br><br>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
